@@ -95,6 +95,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Plugins\AccountCreateWelcomePhoneCallPlugin.cs" />
     <Compile Include="Plugins\AccountValidateAccountPhonePlugin.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
