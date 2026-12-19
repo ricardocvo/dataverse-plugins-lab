@@ -95,7 +95,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="PluginsSales\AccountNormalizeWebsitePreOpPlugin.cs" />
+    <Compile Include="PluginsSales\OpoortunitiesValuesDynamicsEntity.cs" />
     <Compile Include="PluginsSales\OpportunitiesAccountCalculateTotalPlugin.cs" />
+    <Compile Include="PluginsSales\OpportunitiesDeleteAccountTotalPlugin.cs" />
+    <Compile Include="PluginsSales\OpportunitiesUpdateAccountTotalPlugin.cs" />
     <Compile Include="Plugins\AccountCreateWelcomePhoneCallPlugin.cs" />
     <Compile Include="Plugins\AccountValidateAccountPhonePlugin.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
